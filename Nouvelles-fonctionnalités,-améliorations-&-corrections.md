@@ -9,8 +9,13 @@
 
 ## EDT
 
-→ conserver la vue liste + chronologique ⇒ y ajouter les salles
+→ conserver la vue liste + chronologique => y ajouter les salles
 
 → export pdf /enseignant + /semaine
 
 → module permettant de lister l'ensemble des salles libres à un créneau et une journée donnée (/bâtiment ?)## espace partage type res.scx / messagerie inter/intra dept.
+
+## Prévisionnel
+
+→ Entrée spécifique aux heures de PTUT => Affichage des heures sur l'année, divisé en 2 semestres pour faire la répartition des heures de PTUT annuelles
+***
