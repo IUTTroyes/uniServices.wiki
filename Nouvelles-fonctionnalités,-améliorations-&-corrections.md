@@ -7,6 +7,8 @@
 
 → hub d’actus ⇒ inter depts + filtres
 
+→ afficher les absences des agents dans les services + journées de télétravail + infos de contact secondaire
+
 ## EDT
 
 → conserver la vue liste + chronologique => y ajouter les salles
@@ -19,3 +21,5 @@
 
 → Entrée spécifique aux heures de PTUT => Affichage des heures sur l'année, divisé en 2 semestres pour faire la répartition des heures de PTUT annuelles
 ***
+
+## 
