@@ -22,4 +22,6 @@
 → Entrée spécifique aux heures de PTUT => Affichage des heures sur l'année, divisé en 2 semestres pour faire la répartition des heures de PTUT annuelles
 ***
 
-## 
+## Scolarité
+
+→ Ajouter un commentaire à la validation des absences
