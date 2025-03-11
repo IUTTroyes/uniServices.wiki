@@ -25,3 +25,5 @@
 ## Scolarité
 
 → Ajouter un commentaire à la validation des absences
+
+→ Relevés de notes : Découpage auto et lien avec étudiant
