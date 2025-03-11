@@ -30,3 +30,4 @@
 
 → Relevés de notes & attestation de réussite : Découpage auto et lien avec étudiant
 
+→ Génération auto des docs avis de poursuite d'étude (saisie à la main de : avis favorable/défavorable, appréciation + formation demandée)
