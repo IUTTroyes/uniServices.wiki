@@ -17,6 +17,8 @@
 
 → module permettant de lister l'ensemble des salles libres à un créneau et une journée donnée (/bâtiment ?)## espace partage type res.scx / messagerie inter/intra dept.
 
+→ Appel présences : neutraliser le bouton d'appel pour les cours de FC
+
 ## Prévisionnel
 
 → Entrée spécifique aux heures de PTUT => Affichage des heures sur l'année, divisé en 2 semestres pour faire la répartition des heures de PTUT annuelles
@@ -26,4 +28,5 @@
 
 → Ajouter un commentaire à la validation des absences
 
-→ Relevés de notes : Découpage auto et lien avec étudiant
+→ Relevés de notes & attestation de réussite : Découpage auto et lien avec étudiant
+
