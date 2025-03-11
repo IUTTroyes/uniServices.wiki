@@ -31,3 +31,14 @@
 → Relevés de notes & attestation de réussite : Découpage auto et lien avec étudiant
 
 → Génération auto des docs avis de poursuite d'étude (saisie à la main de : avis favorable/défavorable, appréciation + formation demandée)
+
+## Plans de cours
+
+-> Gestion des ressources/SAE sur plusieurs collègues (une seule saisie)
+-> Information sur le dashboard des plans de cours manquants
+-> Cahier de texte "enseignant" pour alimenter le réalisé
+
+## Absences/Présences
+
+-> Lister l'état des appels (faits (absent ou bouton cliqué), non faits)
+-> Ne pas mettre l'appel sur des formations en FC, renvoyer vers EduSign
