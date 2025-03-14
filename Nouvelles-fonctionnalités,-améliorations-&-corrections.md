@@ -9,6 +9,12 @@
 
 → afficher les absences des agents dans les services + journées de télétravail + infos de contact secondaire
 
+→ Nom de l'objet du mail reçu depuis l’intranet (il faudrait indiquer le nom du professeur et l’objet qu'il a mis)
+
+→ Indiquer clairement qui est en copie d'un mail
+
+→ Possibilité d’ouvrir messagerie et notifications en même temps
+
 ## EDT
 
 → conserver la vue liste + chronologique => y ajouter les salles
@@ -18,6 +24,8 @@
 → module permettant de lister l'ensemble des salles libres à un créneau et une journée donnée (/bâtiment ?)## espace partage type res.scx / messagerie inter/intra dept.
 
 → Appel présences : neutraliser le bouton d'appel pour les cours de FC
+
+→ Possibilité d'ajouter des réunions/événements
 
 ## Prévisionnel
 
@@ -31,6 +39,8 @@
 → Relevés de notes & attestation de réussite : Découpage auto et lien avec étudiant
 
 → Génération auto des docs avis de poursuite d'étude (saisie à la main de : avis favorable/défavorable, appréciation + formation demandée)
+
+→ (Vue étudiant) Lorsqu’une matière n'est pas encore notée, l'étudiant a un 0, ce qui l’empêche de se rendre compte de sa moyenne
 
 ## Plans de cours
 
