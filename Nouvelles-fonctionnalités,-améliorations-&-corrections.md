@@ -27,6 +27,8 @@
 
 → Possibilité d'ajouter des réunions/événements
 
+→ Mail auto si modif de cours ?
+
 ## Prévisionnel
 
 → Entrée spécifique aux heures de PTUT => Affichage des heures sur l'année, divisé en 2 semestres pour faire la répartition des heures de PTUT annuelles
