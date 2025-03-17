@@ -44,6 +44,13 @@
 
 → (Vue étudiant) Lorsqu’une matière n'est pas encore notée, l'étudiant a un 0, ce qui l’empêche de se rendre compte de sa moyenne
 
+→ Disposer d’un fichier de sous-commission identique à ce qui est demandé lors du PV de grand jury pour éviter les reprises de données sur Excel source d’erreurs
+
+→ Afficher l'intégralité de la scolarité d'un étudiant (par semestre depuis son arrivée à l'iut)
+
+→ Automatiser les décisions du semestre, de l’année et des années antérieures (V, NV, VCA)
+
+
 ## Plans de cours
 
 -> Gestion des ressources/SAE sur plusieurs collègues (une seule saisie)
@@ -54,3 +61,17 @@
 
 -> Lister l'état des appels (faits (absent ou bouton cliqué), non faits)
 -> Ne pas mettre l'appel sur des formations en FC, renvoyer vers EduSign
+
+## UI
+
+→ tableaux => en-têtes fixes
+
+## Stages
+
+→ filtre sur les stages (ex : année et/ou parcours et/ou stage tel initiation…)
+
+→ Avoir la possibilité de mettre un tuteur par défaut
+
+→ Prévoir des champs plus larges lors du contrôle des formulaires de saisie pour en faciliter la correction (à voir avec Fabien)
+
+→ Laisser la possibilité de saisir le nb de semaine de stage ainsi que le nb de jours effectifs (à voir avec Fabien)
