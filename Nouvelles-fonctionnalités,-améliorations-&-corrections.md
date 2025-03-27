@@ -61,6 +61,7 @@
 
 -> Lister l'état des appels (faits (absent ou bouton cliqué), non faits)
 -> Ne pas mettre l'appel sur des formations en FC, renvoyer vers EduSign
+-> Justificatif des absences : pouvoir mettre une raison sur un refus d'un justificatif
 
 ## UI
 
