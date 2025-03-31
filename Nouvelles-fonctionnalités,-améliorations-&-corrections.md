@@ -50,6 +50,7 @@
 
 → Automatiser les décisions du semestre, de l’année et des années antérieures (V, NV, VCA)
 
+→ Saisie des notes => permettre à l'enseignant qui saisi les notes des étudiants d'ajouter un commentaier global à l'évaluation
 
 ## Plans de cours
 
